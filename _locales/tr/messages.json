@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "Compact Sidebar for WhatsApp Web"
+  },
+  "extensionDescription": {
+    "message": "WhatsApp Web için dar avatar şeridi ve dikey sohbet filtreleri."
+  },
+  "folderRail": {
+    "message": "Sohbet filtreleri"
+  },
+  "toggleCompact": {
+    "message": "Sohbet listesini daralt veya genişlet (Alt+T)"
+  },
+  "toggleNav": {
+    "message": "WhatsApp menüsünü göster veya gizle"
+  },
+  "menu": {
+    "message": "Menü"
+  },
+  "searchChats": {
+    "message": "Sohbet ara"
+  },
+  "compactMode": {
+    "message": "Dar sohbet şeridi"
+  },
+  "compactModeDetail": {
+    "message": "Sohbetleri yalnız avatar olarak göster"
+  },
+  "hoverExpand": {
+    "message": "Üzerine gelince genişlet"
+  },
+  "hoverExpandDetail": {
+    "message": "Fareyle şeride gelince tam listeyi göster"
+  },
+  "showFolderRail": {
+    "message": "Dikey filtre çubuğu"
+  },
+  "showFolderRailDetail": {
+    "message": "Sohbet filtrelerini solda göster"
+  },
+  "hideNativeNav": {
+    "message": "WhatsApp sol menüsünü gizle"
+  },
+  "hideNativeNavDetail": {
+    "message": "Menüyü dişli düğmesiyle geri aç"
+  },
+  "shortcutHint": {
+    "message": "Sohbet listesini değiştirmek için Alt+T tuşlarına basın veya sol üstteki menü düğmesini kullanın."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "Compact Sidebar for WhatsApp Web"
+  },
+  "extensionDescription": {
+    "message": "A compact avatar sidebar and vertical chat filters for WhatsApp Web."
+  },
+  "folderRail": {
+    "message": "Chat filters"
+  },
+  "toggleCompact": {
+    "message": "Collapse or expand chat list (Alt+T)"
+  },
+  "toggleNav": {
+    "message": "Show or hide WhatsApp navigation"
+  },
+  "menu": {
+    "message": "Menu"
+  },
+  "searchChats": {
+    "message": "Search chats"
+  },
+  "compactMode": {
+    "message": "Compact chat list"
+  },
+  "compactModeDetail": {
+    "message": "Show chats as avatars"
+  },
+  "hoverExpand": {
+    "message": "Expand on hover"
+  },
+  "hoverExpandDetail": {
+    "message": "Show the full list when the pointer enters the sidebar"
+  },
+  "showFolderRail": {
+    "message": "Vertical filter bar"
+  },
+  "showFolderRailDetail": {
+    "message": "Show chat filters on the left"
+  },
+  "hideNativeNav": {
+    "message": "Hide WhatsApp navigation"
+  },
+  "hideNativeNavDetail": {
+    "message": "Use the gear button to show the menu again"
+  },
+  "shortcutHint": {
+    "message": "Press Alt+T or use the top-left menu button to toggle the chat list."
+  }
+}
